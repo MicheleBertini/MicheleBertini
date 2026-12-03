@@ -31,5 +31,5 @@ Machine Learning and Artificial Intelligence.
 
 ### Connect with me
 
-[LinkedIn](www.linkedin.com/in/michele-bertini-b2bb21267)
+[LinkedIn](https://www.linkedin.com/in/michele-bertini-b2bb21267)
 
