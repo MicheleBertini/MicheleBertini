@@ -1,6 +1,6 @@
 # Hi, I'm Michele 👋
 
-## Mathematical Engineer | Data Engineering & Analytics
+## Mathematical Engineer | Data Engineering, Analytics & AI
 
 I hold a Master's degree in Mathematical Engineering from Politecnico di Milano,
 with a specialisation in Statistical Learning.
@@ -17,6 +17,12 @@ Power BI dashboards for customer and commercial analytics.
   data warehouse with a star schema, a Power BI dashboard and automated tests
   with GitHub Actions.
 
+- **[Stock Market Analytics Platform](https://github.com/MicheleBertini/stock-market-analytics)**  
+  Developed an end-to-end financial analytics platform using Python, Parquet
+  and DuckDB. Implemented statistical and financial indicators, an interactive
+  Streamlit dashboard and a local Qwen-powered AI assistant using Text-to-SQL.
+  Includes automated testing and continuous integration with GitHub Actions.
+
 - **[Camera Pose Uncertainty Estimation](https://github.com/MicheleBertini/camera-pose-uncertainty-estimation)**  
   MSc thesis project on estimating camera poses and quantifying their
   uncertainty. Used Monte Carlo simulations to compare empirical uncertainty
@@ -24,10 +30,11 @@ Power BI dashboards for customer and commercial analytics.
 
 ### Technical Skills
 
-- **Data engineering:** Python, SQL, PySpark, Databricks, PostgreSQL, ETL/ELT, dimensional modelling
-- **Analytics & reporting:** Power BI, pandas, NumPy, Excel
-- **Statistics & machine learning:** Statistical learning, Monte Carlo simulation, scikit-learn
-- **Testing & version control:** pytest, Git, GitHub Actions
+- **Data Engineering:** Python, SQL, PySpark, Databricks, PostgreSQL, DuckDB, Parquet, ETL/ELT, dimensional modelling
+- **Analytics & Visualisation:** Power BI, pandas, NumPy, Streamlit, Plotly, Excel
+- **Statistics & Machine Learning:** Statistical learning, Monte Carlo simulation, scikit-learn, financial analytics
+- **AI Engineering:** Local LLMs, Ollama, Qwen, Text-to-SQL, Prompt Engineering
+- **Testing & Version Control:** pytest, Git, GitHub Actions
 
 ### Connect with me
 
